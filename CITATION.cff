@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Topological Phase Transition in the SSH Model under a Periodic Coulomb Correction"
+type: software
+authors:
+  - family-names: "Sacasa Céspedes"
+    given-names: "Sebastián Alí"
+    email: "sebastian.sacasa@ucr.ac.cr"
+    affiliation: "Universidad de Costa Rica"
+    orcid: "https://orcid.org/0009-0008-9145-2016"
+repository-code: "https://github.com/ali-sacasa/SSH-Topological-Phase-Transition-Periodic-Coulomb"
+abstract: "Winding number, Berry and Zak phases and bulk–boundary correspondence for the SSH chain with an Ewald-periodised Coulomb correction."
+license:
+  - PolyForm-Noncommercial-1.0.0
+  - CC-BY-NC-ND-4.0
+date-released: "2026-12-04"
+keywords:
+  - "SSH model"
+  - "topological phases"
+  - "winding number"
+  - "Ewald summation"
