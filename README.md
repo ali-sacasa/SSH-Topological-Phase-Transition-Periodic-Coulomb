@@ -16,20 +16,20 @@ This notebook asks how that picture changes once the hoppings are dressed by a l
 
 $$
 H(k) = \begin{pmatrix} 0 & h(k) \\ \overline{h(k)} & 0 \end{pmatrix},
-\qquad h(k) = v + w\,e^{-ik}, \qquad k \in S^1 .
+\qquad h(k) = v + w e^{-ik}, \qquad k \in S^1 .
 $$
 
-Chiral symmetry confines $h(k)$ to a loop in $\mathbb{C}\setminus\{0\}$ whenever the gap is open. The winding number
+Chiral symmetry confines $h(k)$ to a loop in $\mathbb{C}\setminus\lbrace 0\rbrace$ whenever the gap is open. The winding number
 
 $$
-\nu = \frac{1}{2\pi i}\oint_{S^1} \frac{d}{dk}\log h(k)\,dk \;\in\; \mathbb{Z}
+\nu = \frac{1}{2\pi i}\oint_{S^1} \frac{d}{dk}\log h(k) dk \in \mathbb{Z}
 $$
 
 is a homotopy invariant, an element of $\pi_1(\mathbb{C}^\times) \cong \mathbb{Z}$. It can change only when the gap closes, at $v = w$.
 
 **Invariants computed numerically:**
 - the winding number $\nu$;
-- the Berry phase and the Zak phase of the lower band (quantised to $\{0, \pi\} \bmod 2\pi$);
+- the Berry phase and the Zak phase of the lower band (quantised to $\lbrace 0, \pi\rbrace \bmod 2\pi$);
 - edge-state counting and localisation on finite open chains, as the boundary signature of $\nu$.
 
 **Periodic Coulomb potential.** The bare $1/r$ sum is only conditionally convergent. Ewald splitting turns it into two rapidly convergent sums:
